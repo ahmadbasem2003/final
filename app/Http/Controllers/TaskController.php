@@ -32,7 +32,7 @@ class TaskController extends Controller
 
         public function store(Request $request)
         {
-            $request->validate([
+            $request->valedate([
                 'title' => 'required',
                 'category_id' => 'required|exists:categories,id'
             ]);

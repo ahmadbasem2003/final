@@ -1,3 +1,0 @@
-@extends('ams.parent');
-
-
